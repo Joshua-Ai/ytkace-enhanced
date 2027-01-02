@@ -2,8 +2,6 @@
 
 This is my music-friendly fork of [YTKACE](https://github.com/itzzace/ytkace) by **itzzace**. All the credit for the original tweak goes to them, I just wanted Downloads to feel more like an actual music library. Everything upstream does is still here (ad blocking, SponsorBlock, background play, Liquid Glass, downloads, queue, all of that), so one sideloaded app covers both YouTube and my songs.
 
-Quick heads-up: I've had AI help me build and test the Enhanced bits. The original YTKACE is itzzace's work.
-
 ## Install (SideStore / AltStore)
 
 Add this source once and updates just show up in place:
