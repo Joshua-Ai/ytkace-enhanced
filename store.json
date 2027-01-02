@@ -1,8 +1,8 @@
 {
   "name": "YTKACE Enhanced (Joshua)",
   "identifier": "com.joshua.ytkace-music",
-  "subtitle": "YTKACE Enhanced with music-friendly Downloads",
-  "description": "Personal SideStore source for Joshua's YTKACE Enhanced build: album covers, clean title/artist, Downloads search/sort, Arrange A-Z, Spotify-style mini bar.",
+  "subtitle": "YTKACE Enhanced, with Downloads that works like a music library",
+  "description": "My personal SideStore source for YTKACE Enhanced: album covers, clean title/artist, Downloads search and sort, Arrange A-Z, and a Spotify-style mini bar.",
   "iconURL": "https://raw.githubusercontent.com/Joshua-Ai/ytkace-enhanced/main/ytkace-music-icon.png",
   "website": "https://github.com/Joshua-Ai/ytkace-enhanced",
   "apps": [
@@ -10,8 +10,8 @@
       "name": "YTKACE Enhanced",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "itzzace / Joshua",
-      "subtitle": "YouTube Enhanced with music-friendly Downloads",
-      "localizedDescription": "YTKACE Enhanced (based on YTKACE 1.3.2 by itzzace) on YouTube 21.51.1 (iOS 17+) with music downloads: square album covers from YouTube Music, clean title/artist, search and Artist/Album sort, Arrange A-Z in playlists, Spotify-style mini bar with previous/play/next and swipe to dismiss.",
+      "subtitle": "YouTube, with Downloads that works like a music library",
+      "localizedDescription": "YTKACE Enhanced (based on YTKACE 1.3.2 by itzzace) on YouTube 21.51.1 (iOS 17+), with the music bits I wanted: square album covers from YouTube Music, clean title/artist, search and Artist/Album sort, Arrange A-Z in playlists, and a Spotify-style mini bar with previous/play/next that you can swipe away.",
       "iconURL": "https://raw.githubusercontent.com/Joshua-Ai/ytkace-enhanced/main/ytkace-music-icon.png",
       "tintColor": "FF0000",
       "category": "entertainment",
@@ -90,7 +90,7 @@
           "version": "21.51.41",
           "buildVersion": "21.51.41",
           "date": "2026-12-30T23:47:03Z",
-          "localizedDescription": "Music version v1.40\n\nFixes\n• The seek badge number now sits properly in the centre of the ring\n• Removed the \"seconds\" text under the badge, and the dark circle behind it is smaller\n• The badge sits closer to the edge of the cover on both sides",
+          "localizedDescription": "Music version v1.40\n\nFixes\n• The seek badge number actually sits in the middle of the ring now\n• Took the \"seconds\" text out from under the badge, and the dark circle behind it is smaller\n• The badge is a bit closer to the edge of the cover on both sides",
           "downloadURL": "https://github.com/Joshua-Ai/ytkace-enhanced/releases/download/v1.40.0/YTKACE-music-ios17.ipa",
           "size": 145917615,
           "minOSVersion": "17.0"
@@ -99,7 +99,7 @@
           "version": "21.51.35",
           "buildVersion": "21.51.35",
           "date": "2026-12-29T19:32:26Z",
-          "localizedDescription": "Music version v1.34\n\nNew\n• Swipe left or right on the album cover to skip back or forward 5 seconds\n• Lyrics now download automatically for your existing songs and every new download, so they work offline\n\nImprovements\n• Tapping the cover no longer opens lyrics — the top lyrics button does that\n• More screenshots in the source and on GitHub, including official YTKACE shots of unchanged areas",
+          "localizedDescription": "Music version v1.34\n\nNew\n• Swipe left or right on the album cover to skip back or forward 5 seconds\n• Lyrics download on their own now, for songs you already have and every new download, so they work offline\n\nImprovements\n• Tapping the cover doesn't open lyrics anymore, that's what the lyrics button up top is for\n• More screenshots in the source and on GitHub, including official YTKACE ones of the bits I haven't changed",
           "downloadURL": "https://github.com/Joshua-Ai/ytkace-enhanced/releases/download/v1.34.0/YTKACE-music-ios17.ipa",
           "size": 145916507,
           "minOSVersion": "17.0"
@@ -108,7 +108,7 @@
           "version": "21.51.34",
           "buildVersion": "21.51.34",
           "date": "2026-12-29T18:54:32Z",
-          "localizedDescription": "Music version v1.33\n\nFixes\n• Swiping the mini player away no longer crashes the app (found from the crash log: a sleep-timer setting was calling itself forever when playback stopped)\n• Setting a sleep timer no longer crashes either",
+          "localizedDescription": "Music version v1.33\n\nFixes\n• Swiping the mini player away doesn't crash the app anymore (turns out a sleep-timer setting was calling itself forever when playback stopped, found it in the crash log)\n• Setting a sleep timer doesn't crash either",
           "downloadURL": "https://github.com/Joshua-Ai/ytkace-enhanced/releases/download/v1.33.0/YTKACE-music-ios17.ipa",
           "size": 145913923,
           "minOSVersion": "17.0"
